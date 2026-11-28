@@ -4,10 +4,10 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#f4f8ff" />
-<title>Word Garden 🌱 — Two Learners</title>
+<title>Word Garden 🌱 — Courses and Learners</title>
 <style>
 :root{font-family:ui-rounded,"Arial Rounded MT Bold",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#253754;background:#f4f8ff}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at top left,#e5f5ff,transparent 45%),radial-gradient(circle at bottom right,#fff0d8,transparent 42%),#f4f8ff}main{max-width:620px;padding:26px 18px 50px;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px}.eyebrow{font-size:12px;font-weight:800;letter-spacing:.15em;color:#6c87a8}.logo{font-size:26px;font-weight:900;letter-spacing:-.05em;margin:4px 0}.badge{font-size:14px;font-weight:800;color:#4e719c;background:#fff;border:1px solid #dae7f5;padding:10px 14px;border-radius:100px;white-space:nowrap}.card{min-height:435px;background:#fff;border:1px solid #e1eaf4;border-radius:32px;box-shadow:0 18px 45px rgba(43,83,133,.09);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:22px 18px 28px;position:relative}.emoji{font-size:clamp(110px,26vw,165px);line-height:1.4;user-select:none}.word{font-size:clamp(44px,10vw,68px);font-weight:900;letter-spacing:-.045em;text-align:center;overflow-wrap:anywhere;margin:6px 0 25px}.speak{display:flex;align-items:center;justify-content:center;gap:12px;border:0;border-radius:100px;background:#2866c6;color:white;padding:17px 26px;font-weight:900;font-size:18px;min-height:58px;cursor:pointer;box-shadow:0 8px 18px #2866c62b}.speak:active,.nav button:active,.action button:active{transform:scale(.98)}.speak svg{width:23px;height:23px}.hint{color:#8494a8;font-size:13px;text-align:center;margin:17px 0 0}.nav{display:flex;gap:12px;margin-top:19px}.nav button{flex:1;background:#fff;border:1px solid #dce6f1;border-radius:20px;min-height:62px;padding:13px;font-weight:800;font-size:17px;color:#365072;cursor:pointer}.nav .next{background:#253754;color:white;border-color:#253754}.action{display:flex;gap:12px;margin:16px 0}.action button{flex:1;min-height:55px;border-radius:17px;border:1px solid #dae7f5;font-size:15px;font-weight:800;cursor:pointer;background:#fff;color:#4e719c}.action .learned{background:#e9f9ed;border-color:#b9e8c5;color:#278248}.controls{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:20px 0 0}.controls label{font-size:14px;font-weight:700;color:#5c7595;display:flex;gap:7px;align-items:center}.controls select{font:inherit;background:white;color:#365072;border:1px solid #dce6f1;border-radius:12px;padding:8px}.shuffle{background:transparent;border:0;font-size:14px;font-weight:800;color:#2866c6;cursor:pointer;padding:9px}.progress{height:9px;border-radius:99px;background:#dce8f7;overflow:hidden;margin:10px 0}.progress div{height:100%;background:#69c89b;transition:width .2s}.stats{display:flex;justify-content:space-between;color:#607c9b;font-weight:700;font-size:13px}.note{color:#8999ad;text-align:center;font-size:12px;margin-top:24px;line-height:1.6}button:focus-visible,select:focus-visible{outline:3px solid #f5b85c;outline-offset:4px}@media(max-width:390px){.card{min-height:390px}.word{font-size:44px}.nav button{font-size:15px}}
-.selectors{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:#fff;border:1px solid #dae7f5;border-radius:22px;padding:15px;margin:0 0 18px}.selectors label{display:flex;flex-direction:column;gap:7px;font-size:13px;font-weight:800;color:#5c7595}.selectors select{width:100%;min-width:0;font:inherit;font-size:16px;color:#253754;background:#f4f8ff;border:1px solid #dce6f1;border-radius:12px;padding:12px 8px}.selectors .full{grid-column:1/-1}.scope-note{grid-column:1/-1;font-size:12px;color:#71839a;font-weight:700}.selectors select:focus-visible{outline:3px solid #f5b85c;outline-offset:3px}@media(max-width:380px){.selectors{grid-template-columns:1fr}}
+.selectors{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:#fff;border:1px solid #dae7f5;border-radius:22px;padding:15px;margin:0 0 18px}.selectors label[hidden]{display:none!important}.selectors label{display:flex;flex-direction:column;gap:7px;font-size:13px;font-weight:800;color:#5c7595}.selectors select{width:100%;min-width:0;font:inherit;font-size:16px;color:#253754;background:#f4f8ff;border:1px solid #dce6f1;border-radius:12px;padding:12px 8px}.selectors .full{grid-column:1/-1}.scope-note{grid-column:1/-1;font-size:12px;color:#71839a;font-weight:700}.selectors select:focus-visible{outline:3px solid #f5b85c;outline-offset:3px}@media(max-width:380px){.selectors{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -15,8 +15,11 @@
   <header class="top"><div><div class="eyebrow">LEARN · LISTEN · REMEMBER</div><h1 class="logo">Word Garden 🌱</h1></div><div class="badge" id="counter">1 / 139</div></header>
   <section class="selectors" aria-label="Choose learner and exam vocabulary">
     <label>👤 Learner<select id="learner"><option value="child1">Learner 1</option><option value="child2">Learner 2</option></select></label>
-    <label>📅 Exam week<select id="week"><option value="all">All weeks (1–7)</option></select></label>
-    <label class="full">📚 Lesson type<select id="section"><option value="all">All lesson types</option><option value="Phonics">Phonics</option><option value="Spelling">Spelling</option><option value="Reading Plus">Reading Plus</option></select></label>
+    <label>📚 Course<select id="course"><option value="grade1c">Grade 1C Intensive</option><option value="spellingbee">Spelling Bee</option></select></label>
+    <label id="weekRow">📅 Exam week<select id="week"><option value="all">All weeks (1–7)</option></select></label>
+    <label id="levelRow" hidden>🐝 Starter<select id="level"><option value="Starter A">Starter A</option><option value="Starter B">Starter B</option><option value="all">Starter A + B</option></select></label>
+    <label class="full" id="partRow" hidden>🧩 Part<select id="part"><option value="all">All parts (1–4)</option><option value="Part 1">Part 1</option><option value="Part 2">Part 2</option><option value="Part 3">Part 3</option><option value="Part 4">Part 4</option></select></label>
+    <label class="full" id="sectionRow">📖 Lesson type<select id="section"><option value="all">All lesson types</option><option value="Phonics">Phonics</option><option value="Spelling">Spelling</option><option value="Reading Plus">Reading Plus</option></select></label>
     <div class="scope-note" id="scopeInfo" aria-live="polite">Choose your practice words above.</div>
   </section>
   <section class="card" aria-label="Vocabulary flashcard"><div class="emoji" id="emoji" aria-hidden="true">🍎</div><div class="word" id="word">Apple</div><button class="speak" id="speak" type="button" aria-label="Hear the word"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 5-6 4H2v6h3l6 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg> Listen</button><p class="hint" id="hint">Tap to hear the word</p></section>
@@ -863,107 +866,133 @@ const WORDS=[
   "section": "Reading Plus"
  }
 ];
+const SPELLING_BEE_WORDS=[{"emoji":"🎭","word":"act","course":"spellingbee","level":"Starter A","part":"Part 1"},{"emoji":"➕","word":"add","course":"spellingbee","level":"Starter A","part":"Part 1"},{"emoji":"🌬️","word":"air","course":"spellingbee","level":"Starter A","part":"Part 1"},{"emoji":"🔢","word":"any","course":"spellingbee","level":"Starter A","part":"Part 1"},{"emoji":"🦍","word":"ape","course":"spellingbee","level":"Starter A","part":"Part 1"},{"emoji":"👋","word":"away","course":"spellingbee","level":"Starter A","part":"Part 1"},{"emoji":"🏚️","word":"barn","course":"spellingbee","level":"Starter A","part":"Part 1"},{"emoji":"🌊","word":"bay","course":"spellingbee","level":"Starter A","part":"Part 1"},{"emoji":"🐰","word":"bunny","course":"spellingbee","level":"Starter A","part":"Part 1"},{"emoji":"🚕","word":"cab","course":"spellingbee","level":"Starter A","part":"Part 1"},{"emoji":"🐮","word":"calf","course":"spellingbee","level":"Starter A","part":"Part 1"},{"emoji":"🍬","word":"candy","course":"spellingbee","level":"Starter A","part":"Part 1"},{"emoji":"💗","word":"care","course":"spellingbee","level":"Starter A","part":"Part 1"},{"emoji":"🧒","word":"child","course":"spellingbee","level":"Starter A","part":"Part 1"},{"emoji":"🏙️","word":"city","course":"spellingbee","level":"Starter A","part":"Part 1"},{"emoji":"🥶","word":"cold","course":"spellingbee","level":"Starter A","part":"Part 2"},{"emoji":"🎨","word":"color","course":"spellingbee","level":"Starter A","part":"Part 2"},{"emoji":"🍪","word":"cookie","course":"spellingbee","level":"Starter A","part":"Part 2"},{"emoji":"🐄","word":"cow","course":"spellingbee","level":"Starter A","part":"Part 2"},{"emoji":"🐻","word":"cub","course":"spellingbee","level":"Starter A","part":"Part 2"},{"emoji":"☀️","word":"day","course":"spellingbee","level":"Starter A","part":"Part 2"},{"emoji":"🔴","word":"dot","course":"spellingbee","level":"Starter A","part":"Part 2"},{"emoji":"🕊️","word":"dove","course":"spellingbee","level":"Starter A","part":"Part 2"},{"emoji":"👍","word":"easy","course":"spellingbee","level":"Starter A","part":"Part 2"},{"emoji":"🧝","word":"elf","course":"spellingbee","level":"Starter A","part":"Part 2"},{"emoji":"🍂","word":"fall","course":"spellingbee","level":"Starter A","part":"Part 2"},{"emoji":"🪰","word":"fly","course":"spellingbee","level":"Starter A","part":"Part 2"},{"emoji":"🎉","word":"fun","course":"spellingbee","level":"Starter A","part":"Part 2"},{"emoji":"🫧","word":"gum","course":"spellingbee","level":"Starter A","part":"Part 2"},{"emoji":"🔫","word":"gun","course":"spellingbee","level":"Starter A","part":"Part 2"},{"emoji":"🌾","word":"hay","course":"spellingbee","level":"Starter A","part":"Part 3"},{"emoji":"🤝","word":"help","course":"spellingbee","level":"Starter A","part":"Part 3"},{"emoji":"📍","word":"here","course":"spellingbee","level":"Starter A","part":"Part 3"},{"emoji":"⛰️","word":"hill","course":"spellingbee","level":"Starter A","part":"Part 3"},{"emoji":"🐇","word":"hop","course":"spellingbee","level":"Starter A","part":"Part 3"},{"emoji":"🏃","word":"lap","course":"spellingbee","level":"Starter A","part":"Part 3"},{"emoji":"⌛","word":"late","course":"spellingbee","level":"Starter A","part":"Part 3"},{"emoji":"❤️","word":"like","course":"spellingbee","level":"Starter A","part":"Part 3"},{"emoji":"📏","word":"line","course":"spellingbee","level":"Starter A","part":"Part 3"},{"emoji":"👀","word":"look","course":"spellingbee","level":"Starter A","part":"Part 3"},{"emoji":"❤️","word":"love","course":"spellingbee","level":"Starter A","part":"Part 3"},{"emoji":"⬇️","word":"low","course":"spellingbee","level":"Starter A","part":"Part 3"},{"emoji":"➕","word":"more","course":"spellingbee","level":"Starter A","part":"Part 3"},{"emoji":"🚶","word":"move","course":"spellingbee","level":"Starter A","part":"Part 3"},{"emoji":"😴","word":"nap","course":"spellingbee","level":"Starter A","part":"Part 3"},{"emoji":"🚪","word":"open","course":"spellingbee","level":"Starter A","part":"Part 4"},{"emoji":"🏈","word":"pass","course":"spellingbee","level":"Starter A","part":"Part 4"},{"emoji":"🍕","word":"pizza","course":"spellingbee","level":"Starter A","part":"Part 4"},{"emoji":"🐴","word":"pony","course":"spellingbee","level":"Starter A","part":"Part 4"},{"emoji":"🎈","word":"pop","course":"spellingbee","level":"Starter A","part":"Part 4"},{"emoji":"🐶","word":"puppy","course":"spellingbee","level":"Starter A","part":"Part 4"},{"emoji":"🐇","word":"rabbit","course":"spellingbee","level":"Starter A","part":"Part 4"},{"emoji":"💰","word":"rich","course":"spellingbee","level":"Starter A","part":"Part 4"},{"emoji":"🤖","word":"robot","course":"spellingbee","level":"Starter A","part":"Part 4"},{"emoji":"🛟","word":"safe","course":"spellingbee","level":"Starter A","part":"Part 4"},{"emoji":"🫣","word":"shy","course":"spellingbee","level":"Starter A","part":"Part 4"},{"emoji":"🤒","word":"sick","course":"spellingbee","level":"Starter A","part":"Part 4"},{"emoji":"🛑","word":"stop","course":"spellingbee","level":"Starter A","part":"Part 4"},{"emoji":"🕯️","word":"wax","course":"spellingbee","level":"Starter A","part":"Part 4"},{"emoji":"🤐","word":"zipper","course":"spellingbee","level":"Starter A","part":"Part 4"},{"emoji":"🤏","word":"almost","course":"spellingbee","level":"Starter B","part":"Part 1"},{"emoji":"♾️","word":"always","course":"spellingbee","level":"Starter B","part":"Part 1"},{"emoji":"🐾","word":"animal","course":"spellingbee","level":"Starter B","part":"Part 1"},{"emoji":"📿","word":"bead","course":"spellingbee","level":"Starter B","part":"Part 1"},{"emoji":"💭","word":"because","course":"spellingbee","level":"Starter B","part":"Part 1"},{"emoji":"⏮️","word":"before","course":"spellingbee","level":"Starter B","part":"Part 1"},{"emoji":"↪️","word":"bend","course":"spellingbee","level":"Starter B","part":"Part 1"},{"emoji":"🎂","word":"birthday","course":"spellingbee","level":"Starter B","part":"Part 1"},{"emoji":"🐪","word":"camel","course":"spellingbee","level":"Starter B","part":"Part 1"},{"emoji":"🐔","word":"chicken","course":"spellingbee","level":"Starter B","part":"Part 1"},{"emoji":"🖍️","word":"crayon","course":"spellingbee","level":"Starter B","part":"Part 1"},{"emoji":"🦖","word":"dinosaur","course":"spellingbee","level":"Starter B","part":"Part 1"},{"emoji":"🫏","word":"donkey","course":"spellingbee","level":"Starter B","part":"Part 1"},{"emoji":"💭","word":"dream","course":"spellingbee","level":"Starter B","part":"Part 1"},{"emoji":"🐘","word":"elephant","course":"spellingbee","level":"Starter B","part":"Part 1"},{"emoji":"👨‍👩‍👧‍👦","word":"family","course":"spellingbee","level":"Starter B","part":"Part 2"},{"emoji":"👨‍🚒","word":"fireman","course":"spellingbee","level":"Starter B","part":"Part 2"},{"emoji":"🌸","word":"flower","course":"spellingbee","level":"Starter B","part":"Part 2"},{"emoji":"🦒","word":"giraffe","course":"spellingbee","level":"Starter B","part":"Part 2"},{"emoji":"🐠","word":"goldfish","course":"spellingbee","level":"Starter B","part":"Part 2"},{"emoji":"💪","word":"health","course":"spellingbee","level":"Starter B","part":"Part 2"},{"emoji":"🦛","word":"hippo","course":"spellingbee","level":"Starter B","part":"Part 2"},{"emoji":"🏖️","word":"holiday","course":"spellingbee","level":"Starter B","part":"Part 2"},{"emoji":"📦","word":"keep","course":"spellingbee","level":"Starter B","part":"Part 2"},{"emoji":"🐘","word":"large","course":"spellingbee","level":"Starter B","part":"Part 2"},{"emoji":"🐁","word":"little","course":"spellingbee","level":"Starter B","part":"Part 2"},{"emoji":"🧭","word":"lost","course":"spellingbee","level":"Starter B","part":"Part 2"},{"emoji":"🚫","word":"never","course":"spellingbee","level":"Starter B","part":"Part 2"},{"emoji":"➡️","word":"next","course":"spellingbee","level":"Starter B","part":"Part 2"},{"emoji":"🔢","word":"number","course":"spellingbee","level":"Starter B","part":"Part 2"},{"emoji":"📄","word":"paper","course":"spellingbee","level":"Starter B","part":"Part 3"},{"emoji":"👥","word":"people","course":"spellingbee","level":"Starter B","part":"Part 3"},{"emoji":"🖼️","word":"picture","course":"spellingbee","level":"Starter B","part":"Part 3"},{"emoji":"🙏","word":"please","course":"spellingbee","level":"Starter B","part":"Part 3"},{"emoji":"🪢","word":"pull","course":"spellingbee","level":"Starter B","part":"Part 3"},{"emoji":"🤫","word":"quiet","course":"spellingbee","level":"Starter B","part":"Part 3"},{"emoji":"➡️","word":"right","course":"spellingbee","level":"Starter B","part":"Part 3"},{"emoji":"🚀","word":"rocket","course":"spellingbee","level":"Starter B","part":"Part 3"},{"emoji":"⚪","word":"round","course":"spellingbee","level":"Starter B","part":"Part 3"},{"emoji":"📏","word":"rule","course":"spellingbee","level":"Starter B","part":"Part 3"},{"emoji":"🏫","word":"school","course":"spellingbee","level":"Starter B","part":"Part 3"},{"emoji":"⛄","word":"snowman","course":"spellingbee","level":"Starter B","part":"Part 3"},{"emoji":"🧸","word":"soft","course":"spellingbee","level":"Starter B","part":"Part 3"},{"emoji":"🕷️","word":"spider","course":"spellingbee","level":"Starter B","part":"Part 3"},{"emoji":"🌷","word":"spring","course":"spellingbee","level":"Starter B","part":"Part 3"},{"emoji":"🏷️","word":"sticker","course":"spellingbee","level":"Starter B","part":"Part 4"},{"emoji":"💪","word":"strong","course":"spellingbee","level":"Starter B","part":"Part 4"},{"emoji":"🏖️","word":"summer","course":"spellingbee","level":"Starter B","part":"Part 4"},{"emoji":"🍭","word":"sweet","course":"spellingbee","level":"Starter B","part":"Part 4"},{"emoji":"🏷️","word":"tag","course":"spellingbee","level":"Starter B","part":"Part 4"},{"emoji":"📦","word":"things","course":"spellingbee","level":"Starter B","part":"Part 4"},{"emoji":"🏘️","word":"town","course":"spellingbee","level":"Starter B","part":"Part 4"},{"emoji":"🚜","word":"tractor","course":"spellingbee","level":"Starter B","part":"Part 4"},{"emoji":"🚲","word":"tricycle","course":"spellingbee","level":"Starter B","part":"Part 4"},{"emoji":"🫃","word":"tummy","course":"spellingbee","level":"Starter B","part":"Part 4"},{"emoji":"👋","word":"wave","course":"spellingbee","level":"Starter B","part":"Part 4"},{"emoji":"📅","word":"week","course":"spellingbee","level":"Starter B","part":"Part 4"},{"emoji":"🐺","word":"wolf","course":"spellingbee","level":"Starter B","part":"Part 4"},{"emoji":"🪱","word":"worm","course":"spellingbee","level":"Starter B","part":"Part 4"},{"emoji":"📣","word":"yell","course":"spellingbee","level":"Starter B","part":"Part 4"}];
+for(const w of WORDS) w.course='grade1c';
+WORDS.push(...SPELLING_BEE_WORDS);
 const LEGACY_KEY='word-garden-school-weeks1-7-progress';
-const STORE_PREFIX='word-garden-profile-v2-';
+const OLD_STORE_PREFIX='word-garden-profile-v2-';
+const STORE_PREFIX='word-garden-profile-v3-';
 const $=id=>document.getElementById(id);
-const learnerSelect=$('learner'),weekSelect=$('week'),sectionSelect=$('section');
+const learnerSelect=$('learner'),courseSelect=$('course'),weekSelect=$('week'),sectionSelect=$('section'),levelSelect=$('level'),partSelect=$('part');
 for(let n=1;n<=7;n++){const o=document.createElement('option');o.value='Week '+n;o.textContent='Week '+n;weekSelect.appendChild(o);}
 let profile='child1',learned=new Set(),review=new Set();
 let order=WORDS.map((_,i)=>i),position=0;
-function profileKey(id){return STORE_PREFIX+id}
+const wordId=w=>w.course+'|'+w.word;
+const profileKey=id=>STORE_PREFIX+id;
 function readStore(key){try{return JSON.parse(localStorage.getItem(key)||'{}')||{}}catch(e){return {}}}
 function writeStore(key,value){try{localStorage.setItem(key,JSON.stringify(value))}catch(e){}}
 function loadProfile(id){
   profile=id;
   let saved=readStore(profileKey(id));
-  // Carry old single-user progress into Learner 1 only, exactly once.
-  if(id==='child1'&&localStorage.getItem(profileKey(id))===null){
-    saved=readStore(LEGACY_KEY);
+  if(localStorage.getItem(profileKey(id))===null){
+    const old=localStorage.getItem(OLD_STORE_PREFIX+id)===null?(id==='child1'?readStore(LEGACY_KEY):{}):readStore(OLD_STORE_PREFIX+id);
+    saved={
+      learned:(old.learned||[]).map(word=>'grade1c|'+word),
+      review:(old.review||[]).map(word=>'grade1c|'+word)
+    };
     writeStore(profileKey(id),saved);
   }
   learned=new Set(Array.isArray(saved.learned)?saved.learned:[]);
   review=new Set(Array.isArray(saved.review)?saved.review:[]);
+  const pref=readStore('word-garden-preferences-'+id);
+  courseSelect.value=pref.course==='spellingbee'?'spellingbee':'grade1c';
+  weekSelect.value=pref.week||'all';
+  sectionSelect.value=pref.section||'all';
+  levelSelect.value=pref.level||'Starter A';
+  partSelect.value=pref.part||'all';
+  applyCourse();
 }
 function persist(){writeStore(profileKey(profile),{learned:[...learned],review:[...review]})}
-function scopeWords(){return WORDS.filter(w=>(weekSelect.value==='all'||w.week===weekSelect.value)&&(sectionSelect.value==='all'||w.section===sectionSelect.value))}
-function filter(){
-  const mode=$('mode').value;
-  return order.filter(i=>{
-    const w=WORDS[i];
-    return (weekSelect.value==='all'||w.week===weekSelect.value)
-      &&(sectionSelect.value==='all'||w.section===sectionSelect.value)
-      &&(mode==='all'||(mode==='review'?review.has(w.word):!learned.has(w.word)));
-  });
+function persistPrefs(){writeStore('word-garden-preferences-'+profile,{course:courseSelect.value,week:weekSelect.value,section:sectionSelect.value,level:levelSelect.value,part:partSelect.value})}
+function applyCourse(){
+ const spelling=courseSelect.value==='spellingbee';
+ $('weekRow').hidden=spelling;$('sectionRow').hidden=spelling;
+ $('levelRow').hidden=!spelling;$('partRow').hidden=!spelling;
 }
+function inScope(w){
+ if(w.course!==courseSelect.value)return false;
+ if(w.course==='grade1c')return (weekSelect.value==='all'||w.week===weekSelect.value)&&(sectionSelect.value==='all'||w.section===sectionSelect.value);
+ return (levelSelect.value==='all'||w.level===levelSelect.value)&&(partSelect.value==='all'||w.part===partSelect.value);
+}
+function scopeWords(){return WORDS.filter(inScope)}
+function filter(){const mode=$('mode').value;return order.filter(i=>{
+  const w=WORDS[i],key=wordId(w);
+  return inScope(w)&&(mode==='all'||(mode==='review'?review.has(key):!learned.has(key)));
+});}
 function render(){
-  const scope=scopeWords(),items=filter();
-  position=Math.min(position,Math.max(0,items.length-1));
-  const current=items[position], total=scope.length;
-  $('scopeInfo').textContent=learnerSelect.options[learnerSelect.selectedIndex].text+' · '+total+' words in this exam range';
-  if(current===undefined){
-    $('emoji').textContent=total?'🎉':'📚';
-    $('word').textContent=total?'All done!':'No words here';
-    $('counter').textContent='0 / 0';$('speak').disabled=true;
-    $('hint').textContent=total?'Try another practice mode.':'Try another week or lesson type.';
-  }else{
-    const w=WORDS[current];
-    $('emoji').textContent=w.emoji;$('word').textContent=w.word;
-    $('counter').textContent=`${position+1} / ${items.length}`;$('speak').disabled=false;
-    $('hint').textContent=learned.has(w.word)?'⭐ Learned! Tap to listen again.':'Tap to hear the word';
-  }
-  $('know').disabled=current===undefined;$('practice').disabled=current===undefined;
-  const scopedLearned=scope.filter(w=>learned.has(w.word)).length;
-  const scopedReview=scope.filter(w=>review.has(w.word)).length;
-  $('learnedCount').textContent=`${scopedLearned} / ${total} words learned`;
-  $('reviewCount').textContent=`${scopedReview} to review`;
-  const pct=total?Math.round(scopedLearned/total*100):0;
-  $('progressFill').style.width=pct+'%';
-  $('progress').setAttribute('aria-valuenow',String(pct));
+ const scope=scopeWords(),items=filter();
+ position=Math.min(position,Math.max(0,items.length-1));
+ const currentIndex=items[position],total=scope.length;
+ const learnerName=learnerSelect.options[learnerSelect.selectedIndex].text;
+ const courseName=courseSelect.options[courseSelect.selectedIndex].text;
+ $('scopeInfo').textContent=learnerName+' · '+courseName+' · '+total+' words in this exam range';
+ if(currentIndex===undefined){
+   $('emoji').textContent=total?'🎉':'📚';
+   $('word').textContent=total?'All done!':'No words here';
+   $('counter').textContent='0 / 0';$('speak').disabled=true;
+   $('hint').textContent=total?'Try another practice mode.':'Choose another exam range.';
+ }else{
+   const w=WORDS[currentIndex];$('emoji').textContent=w.emoji;$('word').textContent=w.word;
+   $('counter').textContent=`${position+1} / ${items.length}`;$('speak').disabled=false;
+   $('hint').textContent=learned.has(wordId(w))?'⭐ Learned! Tap to listen again.':'Tap to hear the word';
+ }
+ $('know').disabled=currentIndex===undefined;$('practice').disabled=currentIndex===undefined;
+ const scopedLearned=scope.filter(w=>learned.has(wordId(w))).length;
+ const scopedReview=scope.filter(w=>review.has(wordId(w))).length;
+ $('learnedCount').textContent=`${scopedLearned} / ${total} words learned`;
+ $('reviewCount').textContent=`${scopedReview} to review`;
+ const pct=total?Math.round(scopedLearned/total*100):0;
+ $('progressFill').style.width=pct+'%';$('progress').setAttribute('aria-valuenow',String(pct));
 }
 function current(){const items=filter();return items.length?WORDS[items[position]]:null}
 function advance(step){const n=filter().length;if(n){position=(position+step+n)%n;render()}}
 function speak(){
-  const w=current();if(!w)return;
-  if(!('speechSynthesis' in window)){$('hint').textContent='Speech is not supported in this browser.';return;}
-  window.speechSynthesis.cancel();
-  const u=new SpeechSynthesisUtterance(w.word);u.lang='en-US';u.rate=.82;u.pitch=1.02;
-  const voices=window.speechSynthesis.getVoices();
-  const english=voices.find(v=>v.lang.toLowerCase()==='en-us')||voices.find(v=>v.lang.toLowerCase().startsWith('en'));
-  if(english)u.voice=english;
-  window.speechSynthesis.speak(u);
+ const w=current();if(!w)return;
+ if(!('speechSynthesis' in window)){$('hint').textContent='Speech is not supported in this browser.';return;}
+ window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(w.word);u.lang='en-US';u.rate=.82;u.pitch=1.02;
+ const voices=window.speechSynthesis.getVoices();
+ const english=voices.find(v=>v.lang.toLowerCase()==='en-us')||voices.find(v=>v.lang.toLowerCase().startsWith('en'));
+ if(english)u.voice=english;
+ window.speechSynthesis.speak(u);
 }
-function resetRange(){position=0;render()}
 function stopVoice(){if('speechSynthesis' in window)window.speechSynthesis.cancel()}
-learnerSelect.addEventListener('change',()=>{stopVoice();loadProfile(learnerSelect.value);resetRange()});
-weekSelect.addEventListener('change',()=>{stopVoice();resetRange()});
-sectionSelect.addEventListener('change',()=>{stopVoice();resetRange()});
+function resetRange(){stopVoice();position=0;persistPrefs();render()}
+learnerSelect.addEventListener('change',()=>{
+ stopVoice();loadProfile(learnerSelect.value);position=0;
+ try{localStorage.setItem('word-garden-last-learner',learnerSelect.value)}catch(e){}
+ render();
+});
+courseSelect.addEventListener('change',()=>{applyCourse();resetRange()});
+weekSelect.addEventListener('change',resetRange);
+sectionSelect.addEventListener('change',resetRange);
+levelSelect.addEventListener('change',resetRange);
+partSelect.addEventListener('change',resetRange);
 $('speak').addEventListener('click',speak);
 $('next').addEventListener('click',()=>advance(1));
 $('prev').addEventListener('click',()=>advance(-1));
 $('know').addEventListener('click',()=>{
-  const w=current();if(!w)return;
-  learned.add(w.word);review.delete(w.word);persist();
-  if($('mode').value!=='all')position=position%Math.max(1,filter().length);
-  else advance(1);
-  render();
+ const w=current();if(!w)return;const key=wordId(w);
+ learned.add(key);review.delete(key);persist();
+ if($('mode').value!=='all')position=position%Math.max(1,filter().length);
+ else advance(1);
+ render();
 });
 $('practice').addEventListener('click',()=>{
-  const w=current();if(!w)return;
-  review.add(w.word);learned.delete(w.word);persist();advance(1);render();
+ const w=current();if(!w)return;const key=wordId(w);
+ review.add(key);learned.delete(key);persist();advance(1);render();
 });
-$('mode').addEventListener('change',resetRange);
+$('mode').addEventListener('change',()=>{position=0;render()});
 $('shuffle').addEventListener('click',()=>{
-  for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
-  resetRange();
+ for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
+ position=0;render();
 });
 document.addEventListener('keydown',e=>{
-  if(e.target.tagName==='SELECT'||e.altKey||e.ctrlKey||e.metaKey)return;
-  if(e.key==='ArrowRight')advance(1);
-  if(e.key==='ArrowLeft')advance(-1);
-  if(e.key===' '){e.preventDefault();speak()}
+ if(e.target.tagName==='SELECT'||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==='ArrowRight')advance(1);
+ if(e.key==='ArrowLeft')advance(-1);
+ if(e.key===' '){e.preventDefault();speak()}
 });
 try{const last=localStorage.getItem('word-garden-last-learner');if(last==='child2')learnerSelect.value='child2'}catch(e){}
-learnerSelect.addEventListener('change',()=>{try{localStorage.setItem('word-garden-last-learner',learnerSelect.value)}catch(e){}});
 loadProfile(learnerSelect.value);render();
 </script>
 </body>
